@@ -78,7 +78,10 @@ kext 名称与版本（文字说明，仓库不附带 kext 二进制）：
 - kext 名称：`BtRetryFixup.kext`
 - 迭代版本：v5（第五版实验工程，实机运行的就是这一版）
 - kext 内部版本号（CFBundleShortVersionString / CFBundleVersion）：`1.0.0`
-- Bundle ID：`com.btfix.BtRetryFixup`——这是 kext 的唯一标识，写在 `Info.plist` 的 `CFBundleIdentifier` 里，OpenCore 和系统靠它区分和加载这个 kext；`com.btfix` 是占位前缀，`BtRetryFixup` 是插件名。**使用者应把 Bundle ID 改成自己实机机器名称对应的标识**（例如 `com.<你的机器名>.BtRetryFixup`），改时源码 `Info.plist` 与 Xcode 工程的 `PRODUCT_BUNDLE_IDENTIFIER` / `MODULE_NAME` 一起改，同步改 OpenCore `config.plist` 里对该 kext 的引用，然后重新编译再装入 EFI。
+
+### ⚠️ Bundle ID：`com.btfix.BtRetryFixup`（必改）
+
+> **这是 kext 的唯一标识，写在 `Info.plist` 的 `CFBundleIdentifier` 里，OpenCore 和系统靠它区分和加载这个 kext；`com.btfix` 是占位前缀，`BtRetryFixup` 是插件名。使用者应把 Bundle ID 改成自己实机机器名称对应的标识（例如 `com.<你的机器名>.BtRetryFixup`），改时源码 `Info.plist` 与 Xcode 工程的 `PRODUCT_BUNDLE_IDENTIFIER` / `MODULE_NAME` 一起改，同步改 OpenCore `config.plist` 里对该 kext 的引用，然后重新编译再装入 EFI。**
 
 睡眠唤醒等问题的脚本兜底（BtWakeFix、earphone-reconnect）只在上文文字说明，不随本仓库上传。
 
