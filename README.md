@@ -65,7 +65,6 @@
 | 耳机掉线不自动回连 | **earphone-reconnect**：blueutil + LaunchAgent 每 10 秒尝试拉回（耳机 5 分钟窗口） |
 | 耳机配对钥匙失效 | 无自动办法，手动忽略后重新配对 |
 | 剪贴板偶尔卡住 | `killall useractivityd sharingd pboard`，有时能救，非保证 |
-| Watch 解锁 | 这张卡上测两次不工作，保持关闭 |
 
 ## 仓库内容
 
